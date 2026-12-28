@@ -1,7 +1,7 @@
 import socket
 
 HOST = "127.0.0.1"
-FIN = "8008"
+FIN = "8080"
 
 with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as servidor:
     servidor.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
